@@ -573,6 +573,17 @@
             "React",
             "Docker"
           ]
+        },
+        {
+          "name": "Ali Ahmed",
+          "github_link": "https://github.com/QuantumBreakz",
+          "github_user": "QuantumBreakz",
+          "web": "https://aliahmed.si",
+          "technologies": [
+            "Python",
+            "TypeScript",
+            "JavaScript"
+          ]
         }
       ]
     },
