@@ -573,6 +573,21 @@
             "React",
             "Docker"
           ]
+        },
+        {
+          "name": "Ahmed Nawaz",
+          "github_link": "https://github.com/AhmedNavaz",
+          "github_user": "AhmedNavaz",
+          "web": "https://codeshi.dev",
+          "technologies": [
+            "JavaScript",
+            "TypeScript",
+            "Dart",
+            "Flutter",
+            "Node.js",
+            "Electron",
+            "AI Developer Tools"
+          ]
         }
       ]
     },
