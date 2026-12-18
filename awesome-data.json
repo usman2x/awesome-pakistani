@@ -647,6 +647,17 @@
                         "Node.js",
                         "Docker"
                     ]
+                },
+                {
+                    "name": "Houstel.pk",
+                    "github_link": "https://github.com/houstel-pk",
+                    "github_user": "houstel-pk",
+                    "web": "https://houstel.pk",
+                    "technologies": [
+                        "PHP",
+                        "Laravel",
+                        "JavaScript"
+                    ]
                 }
             ]
         },
