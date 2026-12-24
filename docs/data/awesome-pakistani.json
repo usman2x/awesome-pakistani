@@ -573,6 +573,21 @@
             "React",
             "Docker"
           ]
+        },
+        {
+          "name": "Muhammad Asim Saleem",
+          "github_link": "https://github.com/asimcreative",
+          "github_user": "asimcreative",
+          "web": "https://www.asimsaleem.dev",
+          "technologies": [
+            "PHP",
+            "Laravel",
+            "WordPress",
+            "WooCommerce",
+            "Shopify",
+            "JavaScript",
+            "TypeScript"
+          ]
         }
       ]
     },
