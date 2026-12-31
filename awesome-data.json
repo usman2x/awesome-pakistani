@@ -647,6 +647,17 @@
                         "Node.js",
                         "Docker"
                     ]
+                },
+                {
+                    "name": "FarSec Cyber Security",
+                    "github_link": "https://github.com/farsecpk",
+                    "github_user": "farsecpk",
+                    "web": "https://farsec.com.pk",
+                    "technologies": [
+                        "Python",
+                        "JavaScript",
+                        "Security"
+                    ]
                 }
             ]
         },
